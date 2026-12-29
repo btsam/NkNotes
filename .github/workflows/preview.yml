@@ -51,4 +51,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "arm64-preview-${SOURCE:0:8}" dist/* --target "$SOURCE" --prerelease --title 'NkNotes · ARM64 Linux Flatpak 测试版' --notes "社区构建，未经 NextKde 官方签名。适用于 Linux aarch64 和 KDE Platform 6.11。安装时选择文件名以 -aarch64.flatpak 结尾且不含 .Sources 的应用包。.Sources 为配套源码。已校验 OSTree、运行时架构和主程序 ELF。建议在测试环境使用，应用 ID 与正式版相同。源码提交 $SOURCE 。[构建记录](https://github.com/$GH_REPO/actions/runs/$RUN)"
+          gh release upload arm64-preview-af869ad4 dist/*
